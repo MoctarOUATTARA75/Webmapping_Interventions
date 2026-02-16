@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1,user-scalable=no,maximum-scale=1,width=device-width">
+        <meta name="mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <link rel="stylesheet" href="./resources/ol.css">
+        <link rel="stylesheet" href="resources/fontawesome-all.min.css">
+        <link href="resources/photon-geocoder-autocomplete.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="./resources/ol-layerswitcher.css">
+        <link rel="stylesheet" href="./resources/qgis2web.css">
+        <style>
+        html, body {
+            background-color: #ffffff;
+        }
+        .ol-control > * {
+            background-color: #f8f8f8!important;
+            color: #444444!important;
+            border-radius: 0px;
+        }
+        .ol-attribution a, .gcd-gl-input::placeholder, .search-layer-input-search::placeholder {
+            color: #444444!important;
+        }
+        .search-layer-input-search {
+            background-color: #f8f8f8!important;
+        }
+        .ol-control > *:focus, .ol-control >*:hover {
+            background-color: rgba(248, 248, 248, 0.7)!important;
+        } 
+        .ol-control {
+            background-color: rgba(255,255,255,.4) !important;
+            padding: 2px !important;
+        } 
+        </style>
+
+        <style>
+        html, body, #map {
+            width: 100%;
+            height: 100%;
+            padding: 0;
+            margin: 0;
+        }
+        </style>
+        <title>CARTOGRAPHIE DES INTERVENTIONS DE LUTTE CONTRE LE PALUDISME AU BURKINA FASO</title>
+    </head>
+    <body>
+        <div id="map">
+            <div id="popup" class="ol-popup">
+                <a href="#" id="popup-closer" class="ol-popup-closer"></a>
+                <div id="popup-content"></div>
+            </div>
+        </div>
+        <script src="resources/qgis2web_expressions.js"></script>
+<script src="resources/proj4.js"></script>
+        <script>proj4.defs('EPSG:32630','+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs');</script>
+        <script src="./resources/functions.js"></script>
+        <script src="./resources/ol.js"></script>
+        <script src="./resources/ol-layerswitcher.js"></script>
+        <script src="resources/photon-geocoder-autocomplete.min.js"></script>
+        <script src="layers/2016copiecopie_1.js"></script><script src="layers/2016copie_2.js"></script><script src="layers/2016copie_3.js"></script><script src="layers/2016copie_4.js"></script><script src="layers/2016copie_5.js"></script><script src="layers/2016_6.js"></script><script src="layers/2020copiecopiecopie_7.js"></script><script src="layers/2020copiecopiecopie_8.js"></script><script src="layers/2020copiecopie_9.js"></script><script src="layers/2020copie_10.js"></script><script src="layers/2020_11.js"></script><script src="layers/2018_12.js"></script><script src="layers/2017_13.js"></script><script src="layers/2016_14.js"></script><script src="layers/2015_15.js"></script><script src="layers/2024_16.js"></script><script src="layers/2023_17.js"></script><script src="layers/2022_18.js"></script><script src="layers/2021_19.js"></script><script src="layers/2020_20.js"></script><script src="layers/2018_21.js"></script><script src="layers/2017_22.js"></script><script src="layers/2016_23.js"></script><script src="layers/2015_24.js"></script><script src="layers/Morans2015_25.js"></script><script src="layers/Morans2016_26.js"></script><script src="layers/Morans2017_27.js"></script><script src="layers/Morans2018_28.js"></script><script src="layers/Morans2020_29.js"></script><script src="layers/Morans2021_30.js"></script><script src="layers/Morans2022_31.js"></script><script src="layers/Morans2023_32.js"></script><script src="layers/Morans2024_33.js"></script><script src="layers/2024_34.js"></script><script src="layers/2023_35.js"></script><script src="layers/2022_36.js"></script><script src="layers/2021_37.js"></script><script src="layers/2020_38.js"></script><script src="layers/2018_39.js"></script><script src="layers/2017_40.js"></script><script src="layers/2016_41.js"></script><script src="layers/2015_42.js"></script>
+        <script src="styles/2016copiecopie_1_style.js"></script><script src="styles/2016copie_2_style.js"></script><script src="styles/2016copie_3_style.js"></script><script src="styles/2016copie_4_style.js"></script><script src="styles/2016copie_5_style.js"></script><script src="styles/2016_6_style.js"></script><script src="styles/2020copiecopiecopie_7_style.js"></script><script src="styles/2020copiecopiecopie_8_style.js"></script><script src="styles/2020copiecopie_9_style.js"></script><script src="styles/2020copie_10_style.js"></script><script src="styles/2020_11_style.js"></script><script src="styles/2018_12_style.js"></script><script src="styles/2017_13_style.js"></script><script src="styles/2016_14_style.js"></script><script src="styles/2015_15_style.js"></script><script src="styles/2024_16_style.js"></script><script src="styles/2023_17_style.js"></script><script src="styles/2022_18_style.js"></script><script src="styles/2021_19_style.js"></script><script src="styles/2020_20_style.js"></script><script src="styles/2018_21_style.js"></script><script src="styles/2017_22_style.js"></script><script src="styles/2016_23_style.js"></script><script src="styles/2015_24_style.js"></script><script src="styles/Morans2015_25_style.js"></script><script src="styles/Morans2016_26_style.js"></script><script src="styles/Morans2017_27_style.js"></script><script src="styles/Morans2018_28_style.js"></script><script src="styles/Morans2020_29_style.js"></script><script src="styles/Morans2021_30_style.js"></script><script src="styles/Morans2022_31_style.js"></script><script src="styles/Morans2023_32_style.js"></script><script src="styles/Morans2024_33_style.js"></script><script src="styles/2024_34_style.js"></script><script src="styles/2023_35_style.js"></script><script src="styles/2022_36_style.js"></script><script src="styles/2021_37_style.js"></script><script src="styles/2020_38_style.js"></script><script src="styles/2018_39_style.js"></script><script src="styles/2017_40_style.js"></script><script src="styles/2016_41_style.js"></script><script src="styles/2015_42_style.js"></script>
+        <script src="./layers/layers.js" type="text/javascript"></script> 
+        <script src="./resources/Autolinker.min.js"></script>
+        <script src="./resources/qgis2web.js"></script>        
+    </body>
+</html>
